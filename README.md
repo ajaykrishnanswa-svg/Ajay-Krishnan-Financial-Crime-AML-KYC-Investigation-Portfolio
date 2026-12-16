@@ -1,8 +1,15 @@
-# Ajay Krishnan — Financial Crime & AML/KYC Investigation Portfolio
+# Ajay Krishnan - Financial Crime & AML/KYC Investigation Portfolio
 
-**Focus Areas:** Customer Due Diligence (CDD) • Enhanced Due Diligence (EDD) • STR Operational Analysis • Open-Source Intelligence (OSINT) • On-Chain Risk Tracing  
-**Location:** Pudukkottai, Tamil Nadu, India (Open to Global Remote Roles)  
-**Connect:** [LinkedIn Profile](https://www.linkedin.com/in/your-profile) • [Email](mailto:ajaykrishnanswa@gmail.com)
+## Investigation Portfolio Repositories
+
+* **Primary Investigation Portfolio (On-Chain Sanctions Tracing & Fiat STR Case Studies):** [Ajay-Krishnan-Financial-Crime-AML-KYC-Investigation-Portfolio](https://github.com/ajaykrishnanswa-svg/Ajay-Krishnan-Financial-Crime-AML-KYC-Investigation-Portfolio)
+* **AML & KYC Investigation Case Files:** [Aml-kyc-investigation-portfolio](https://github.com/ajaykrishnanswa-svg/Aml-kyc-investigation-portfolio)
+
+**Focus Areas:** Customer Due Diligence (CDD) • Enhanced Due Diligence (EDD) • STR Operational Analysis • Open-Source (OSINT) • On-Chain Risk Tracing
+
+**Location:** Pudukkottai, Tamil Nadu, India (Open to Global Remote Roles)
+
+**Connect:** [LinkedIn Profile](https://www.linkedin.com/in/ajaykrishnan-swa-spans04) • [Email](mailto:ajaykrishnanswa@gmail.com)
 
 > **Compliance & Data Disclaimer:** *All traditional banking and fiat case studies in this repository use synthetic, anonymized datasets modeled on FATF typologies and RBI KYC guidelines—no confidential customer or institutional records are disclosed. All blockchain investigations rely exclusively on publicly verifiable U.S. Treasury OFAC releases and public Ethereum ledger data.*
 
@@ -108,4 +115,4 @@ Financial Crime Compliance and KYC Specialist with 4+ years of banking and finan
 > The pattern of sub-threshold inbound transfers from multiple unrelated senders followed by immediate outward consolidation aligns with **Smurfing/Structuring and Pass-Through Mule Account typologies**. Recommend immediate escalation to the Principal Officer / MLRO for **FIU-IND STR filing**, Enhanced Due Diligence (EDD) outreach, and account debit freeze pending Source of Funds verification.
 
 * **Final Disposition:** **ESCALATED FOR STR FILING & ACCOUNT RESTRICTION**
-*
+
